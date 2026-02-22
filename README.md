@@ -1,11 +1,23 @@
-<div align="center">
+# Yojana Setu AI – Intelligent AI Assistant
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+## Overview
+Yojana Setu AI is a professional, ChatGPT-style AI assistant built with React, Tailwind CSS, and the Google Gemini API. It features a clean, dark-themed interface with session management and markdown support.
 
-  <h1>Built with AI Studio</h2>
+## Features
+- **ChatGPT-Style UI**: A modern, dark-themed interface with a sidebar for chat history.
+- **Session Management**: Automatically saves chat sessions to local storage.
+- **Markdown Support**: Renders AI responses with full markdown formatting (code blocks, lists, etc.).
+- **Conversation Context**: Maintains history within each session for intelligent follow-up responses.
+- **Responsive Design**: Works seamlessly on desktop and mobile devices.
+- **Fast & Reliable**: Powered by Gemini 3 Flash for low-latency responses.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Tech Stack
+- **Frontend**: React 19, Tailwind CSS 4, Lucide Icons, Motion (Framer Motion).
+- **Backend**: Node.js, Express (serving as the application host).
+- **AI**: Google Gemini API (integrated via `@google/genai`).
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Project Structure
+- `src/App.tsx`: Main application logic and UI.
+- `server.ts`: Express server for hosting and API routing.
+- `src/index.css`: Global styles and Tailwind configuration.
+- `metadata.json`: Application metadata and permissions.

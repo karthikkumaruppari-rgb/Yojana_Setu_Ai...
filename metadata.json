@@ -1,0 +1,5 @@
+{
+  "name": "Yojana Setu AI – AI Chatbot for Government Scheme Awareness",
+  "description": "An AI-powered chatbot helping citizens discover personalized government welfare schemes with speech support in regional languages.",
+  "requestFramePermissions": ["microphone"]
+}
